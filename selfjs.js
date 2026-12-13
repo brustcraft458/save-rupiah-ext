@@ -260,19 +260,12 @@
   const origSearchChildren = searchContainer ? Array.from(searchContainer.children).map(c => c.cloneNode(true)) : [];
   const QUOTES = [
     "People in the village don't use dollars.",
-    "I am not a puppet, believe me.",
-    "The economy is doing tremendously.",
-    "Nobody knows stocks better than me.",
-    "This is a very good price, very nice.",
+    "The rupiah is weakening due to attacks by Antek Antek Async.",
+    "It's useless to study if you don't eat.",
     "We will make Indonesia great again.",
-    "The budget? We'll save so much, you'll be tired of saving.",
-    "I was trained by the best, I'm not bluffing.",
-    "Free trade? We love free trade. The best trade.",
-    "Everybody is saying it's incredible.",
-    "My wealth? Let's not talk about it.",
     "Corruption? What corruption? Fake news.",
-    "We're going to win so much, you'll get tired of winning.",
-    "The stock market is doing tremendously.",
+    "The vice president resigned because he wanted to play GTA 6.",
+    "It is time to plant oil palms.",
     "I alone can fix it.",
     "Believe me, it's going to be beautiful."
   ];
